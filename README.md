@@ -40,3 +40,7 @@ python -m unittest
 ```
 
 The tests use the sample page and mocked requests, so they need no network.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
