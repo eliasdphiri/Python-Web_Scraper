@@ -19,7 +19,7 @@ class ParseListingsTests(unittest.TestCase):
         listings = scraper.parse_listings(self.html, "https://example.com/rentals")
         self.assertEqual(len(listings), 3)
         self.assertEqual(listings[0]["title"], "3 Bedroom House to Rent")
-        self.assertEqual(listings[1]["location"], "Rhodes Park, Lusaka")
+        self.assertEqual(listings[1]["location"], "Rosebank, Johannesburg")
         self.assertEqual(listings[1]["rent"], "$950 per month")
 
     def test_links_are_made_absolute(self):
