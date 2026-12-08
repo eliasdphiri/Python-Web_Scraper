@@ -1,5 +1,7 @@
 # Python Web Scraper
 
+[![tests](https://github.com/eliasdphiri/Python-Web_Scrapper/actions/workflows/tests.yml/badge.svg)](https://github.com/eliasdphiri/Python-Web_Scrapper/actions/workflows/tests.yml)
+
 Scrapes listing cards from a web page into a CSV file, using `requests` and Beautiful Soup. The page layout is described with CSS selectors, so the same script works on any site that shows a list of similar items.
 
 ## Setup
